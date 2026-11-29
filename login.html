@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <style>
+        header{
+            background-color: rgb(8, 28, 255);
+            height: 100px;
+            margin-left: -10px;
+            margin-top: -10px;
+            font-size: 5rem;
+            font-family: 'Poppins', sans-serif;
+        }
+        .login{
+            color: white;
+               margin-left: 70px;
+        }
+        body{
+             font-family: 'Poppins', sans-serif;
+                background-color: rgb(1, 1, 66);
+                color:white;
+                height: 1.2px;
+        }
+        form{
+            font-family: 'Poppins', sans-serif;
+            margin-left: 50px;
+            margin-top: 50px;
+            font-size: larger;
+            background-color: rgb(83, 206, 220);
+            margin-right: 700px;
+        }
+        .password{
+            margin-left: 22px;
+        }
+        .username{
+           
+            margin-left: 17px;
+        }
+        .email{
+            margin-left: 58px;
+        }
+        .age{
+            margin-left: 70px;
+        }
+       
+        .btn{
+            margin-left: 150px;
+            text-decoration: none;
+        }
+        
+        .btn :hover{
+            cursor: pointer;
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="login">login</div>
+        </nav>
+    </header>
+    <form>
+        <label class="username" for="username">Username:</label>
+    <input type="text" id="username" name="username"><br><br><br>
+
+     <label class="password" for="password">Password:</label>
+     <input type="password" id="password" name="password"><br><br><br>
+    
+    <label class="email" for="email">Email:</label>
+     <input type="email" id="email" name="email"><br><br><br>
+    
+    <label class="age" for="age">Age:</label>
+     <input type="number" id="age" name="age"><br><br><br><br>
+    
+     <button class="btn"><span class="submit"><a href="index.html">Login</a></span></button>
+     
+    </form>
+    
+</body>
+</html>
